@@ -6,7 +6,9 @@
     transition: box-shadow 0,2s;
 }
 .navbar:hover {
-    box-shadow: 5px 10px 10px rgba(0, 0, 0, 01.2px);
+    box-shadow: 5px 10px 10px rgba(63, 101, 129, 0.2);
+    opacity: 0.8;
+
 }
 
 .nav {
@@ -70,6 +72,7 @@ h2 {
 .footer {
     margin-top: 150px;
     border: 1px;
+    border-radius: 10px;
     border-style: solid;
     border-color: black;
     padding-top: 20px;

@@ -69,6 +69,25 @@ h2 {
     font-size: x-large;
 }
 
+button {
+    color: rgb(5, 5, 5);
+    margin-top: 80px;
+    margin-bottom: 0px;
+    margin-left: 20px;
+    background-color: rgb(23, 235, 235);
+    border: 1px;
+    border-radius: 2px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    text-decoration: none; 
+    transition: opacity 0.2s,
+        box-shadow ease-in-out;
+}
+button:hover {
+    opacity: 0.9;
+    box-shadow: 5px 5px 8px rgba(2, 2, 2, 0.3px);
+}
+
 .footer {
     margin-top: 150px;
     border: 1px;
